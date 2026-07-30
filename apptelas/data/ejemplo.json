@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1753906042022,
+    "marca": "jonathan",
+    "tela": "Azul",
+    "codigoCierre": "0062 azul pizarra",
+    "colorCierre": "Hilo Tristar Texturizado 70",
+    "codigoHilo": "Hilo Tristar 414",
+    "colorHilo": "Azul",
+    "telaImg": "1753906042029_tela_tela jane azul.png",
+    "cierreImg": "1753906042029_cierre_062 cierre azul pizarra.png",
+    "hiloImg": "1753906042029_hilo_HILO AZUL 414.png"
+  },
+  {
+    "id": 1785180297550,
+    "marca": "emmanuel",
+    "tela": "prueba",
+    "codigoCierre": "prueba",
+    "colorCierre": "prueba",
+    "codigoHilo": "prueba",
+    "colorHilo": "prueba",
+    "telaImg": "1785180297551_tela_Calificaciones de plataforma de materias semestre 2 (1).png",
+    "cierreImg": "1785180297551_cierre_Calificaciones de plataforma de materias semestre 2 (1).png",
+    "hiloImg": "1785180297551_hilo_Calificaciones de plataforma de materias semestre 2 (1).png"
+  }
+]
